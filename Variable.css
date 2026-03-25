@@ -1,0 +1,18 @@
+
+:root {
+  --bg-dark:        #10141e;
+  --bg-sidebar:     #161d2f;
+  --bg-card:        #1a2035;
+  --bg-input:       #161d2f;
+  --accent:         #fc4747;
+  --accent-hover:   #ff6b6b;
+  --text-primary:   #ffffff;
+  --text-secondary: #c8d0e0;
+  --text-muted:     #5a6a85;
+  --bookmark-bg:    rgba(16, 20, 30, 0.7);
+  --radius-sm:      4px;
+  --radius:         8px;
+  --radius-lg:      12px;
+  --sidebar-w:      96px;
+  --transition:     0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}

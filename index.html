@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MovieBox</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="Variable.css"/>
+  <link rel="stylesheet" href="Stylesheet.css"/>
+</head>
+<body>
+ 
+  <!-- ════════════════ SIDEBAR ════════════════ -->
+  <aside class="sidebar">
+    <div class="logo">
+      <i class="fa-solid fa-clapperboard"></i>
+    </div>
+ 
+    <nav>
+      <a href="#" class="active" data-screen="home" title="Home">
+        <i class="fa-solid fa-border-all"></i>
+      </a>
+      <a href="#" data-screen="movies" title="Movies">
+        <i class="fa-solid fa-film"></i>
+      </a>
+      <a href="#" data-screen="tv" title="TV Series">
+        <i class="fa-solid fa-tv"></i>
+      </a>
+      <a href="#" data-screen="bookmarks" title="Bookmarks">
+        <i class="fa-solid fa-bookmark"></i>
+      </a>
+    </nav>
+ 
+    <div class="avatar">
+      <img src="https://i.pravatar.cc/80?img=12" alt="User Avatar"/>
+    </div>
+  </aside>
+ 
+ 
+  <!-- ════════════════ MAIN ════════════════ -->
+  <main class="main">
+ 
+    <!-- ══ SCREEN 1: HOME ══ -->
+    <section class="screen active" id="home">
+ 
+      <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="home-search"
+          placeholder="Search for movies or TV series" autocomplete="off"/>
+      </div>
+ 
+      <!-- Trending -->
+      <h2 class="section-title">Trending</h2>
+      <div class="trending-row">
+ 
+         <div class="card-large">
+          <img src="https://i.pinimg.com/1200x/9c/ff/09/9cff09581a368972414447332c1688bb.jpg" alt="John Wick"/>
+          <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          <div class="card-overlay">
+            <div class="meta-row">
+              <span>2019</span><span class="dot">•</span>
+              <i class="fa-regular fa-file"></i><span>Movie</span><span class="dot">•</span>
+              <span>PG</span>
+            </div>
+            <p class="title">John Wick</p>
+          </div>
+        </div>
+ 
+        <div class="card-large">
+          <img src="https://i.pinimg.com/736x/7a/5e/85/7a5e85a88aff3226e984c4c73e06c248.jpg" alt="The Expendables 3"/>
+          <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          <div class="card-overlay">
+            <div class="meta-row">
+              <span>2021</span><span class="dot">•</span>
+              <i class="fa-regular fa-file"></i><span>Movie</span><span class="dot">•</span>
+              <span>PG</span>
+            </div>
+            <p class="title">The Expendables</p>
+          </div>
+        </div>
+ 
+        <div class="card-large">
+          <img src="https://i.pinimg.com/736x/66/ec/b5/66ecb58a7db3308030eac58dbb3d39c3.jpg" alt="Ava"/>
+          <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          <div class="card-overlay">
+            <div class="meta-row">
+              <span>2019</span><span class="dot">•</span>
+              <i class="fa-solid fa-tv"></i><span>TV Series</span><span class="dot">•</span>
+              <span>E</span>
+            </div>
+            <p class="title">Avatar</p>
+          </div>
+        </div>
+ 
+      </div><!-- /trending-row -->
+ 
+      <!-- Recommended -->
+      <h2 class="section-title">Recommended for you</h2>
+      <div class="recommended-grid">
+
+        <div class="card-small" data-title="Top Gun" data-type="movie">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/1200x/8f/a5/ec/8fa5ec5309acd043e63c595cf038911d.jpg" alt="Top Gun"/>
+            <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          </div>
+          <div class="card-meta">
+            <div class="meta-row">
+              <span>2019</span><span class="dot">•</span>
+              <i class="fa-regular fa-file"></i><span>Movie</span><span class="dot">•</span>
+              <span>PG</span>
+            </div>
+            <p class="title">Top Gun</p>
+          </div>
+        </div>
+ 
+         <div class="card-small" data-title="The Mechanic" data-type="movie">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/1200x/f8/37/98/f83798db843ee8e9a615acede5761650.jpg" alt="The Mechanic"/>
+            <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          </div>
+          <div class="card-meta">
+            <div class="meta-row">
+              <span>2019</span><span class="dot">•</span>
+              <i class="fa-regular fa-file"></i><span>Movie</span><span class="dot">•</span>
+              <span>PG</span>
+            </div>
+            <p class="title">The Mechanic</p>
+          </div>
+        </div>
+ 
+        <div class="card-small" data-title="Call of Duty" data-type="tv">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/1200x/1f/e5/ab/1fe5ab9cb4c064ec069017f61c3b1936.jpg" alt="Call of Duty"/>
+            <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          </div>
+          <div class="card-meta">
+            <div class="meta-row">
+              <span>2019</span><span class="dot">•</span>
+              <i class="fa-solid fa-tv"></i><span>TV Series</span><span class="dot">•</span>
+              <span>PG</span>
+            </div>
+            <p class="title">Call of Duty</p>
+          </div>
+        </div>
+ 
+        <div class="card-small" data-title="Encanto" data-type="Cartoon">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/736x/4c/2b/38/4c2b38d4273129a056fafd32e96294bf.jpg" alt="Encanto"/>
+            <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          </div>
+          <div class="card-meta">
+            <div class="meta-row">
+              <span>2017</span><span class="dot">•</span>
+              <i class="fa-regular fa-file"></i><span>Movie</span><span class="dot">•</span>
+              <span>18+</span>
+            </div>
+            <p class="title">Encanto</p>
+          </div>
+        </div>
+ 
+        <div class="card-small" data-title="Avengers: End Game" data-type="movie">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/1200x/47/c0/68/47c068fc0aafb97bcc3601fce71a8536.jpg" alt="Avengers: End Game"/>
+            <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          </div>
+          <div class="card-meta">
+            <div class="meta-row">
+              <span>2019</span><span class="dot">•</span>
+              <i class="fa-regular fa-file"></i><span>Movie</span><span class="dot">•</span>
+              <span>E</span>
+            </div>
+            <p class="title">Avengers: End Game</p>
+          </div>
+        </div>
+ 
+        <div class="card-small" data-title="Lion King" data-type="tv">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/avif/1200x/35/88/1d/35881d86ffc9d9cdd995a9d0eeb26ef8.avf" alt="Lion King"/>
+            <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          </div>
+          <div class="card-meta">
+            <div class="meta-row">
+              <span>2016</span><span class="dot">•</span>
+              <i class="fa-solid fa-tv"></i><span>Cartoon</span><span class="dot">•</span>
+              <span>E</span>
+            </div>
+            <p class="title">Lion King</p>
+          </div>
+        </div>
+ 
+        <div class="card-small" data-title="Coco Loco" data-type="tv">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/736x/6e/71/d7/6e71d73224515421e0355febb2a856da.jpg" alt="Coco Loco"/>
+            <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          </div>
+          <div class="card-meta">
+            <div class="meta-row">
+              <span>2016</span><span class="dot">•</span>
+              <i class="fa-solid fa-tv"></i><span>Cartoon</span><span class="dot">•</span>
+              <span>PG</span>
+            </div>
+            <p class="title">Coco Loco</p>
+          </div>
+        </div>
+ 
+        <div class="card-small" data-title="Wakanda Forever" data-type="movie">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/736x/cb/7c/93/cb7c93c994c576858c0f553248277d5c.jpg" alt="Wakanda Forever"/>
+            <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          </div>
+          <div class="card-meta">
+            <div class="meta-row">
+              <span>2017</span><span class="dot">•</span>
+              <i class="fa-regular fa-file"></i><span>Movie</span><span class="dot">•</span>
+              <span>E</span>
+            </div>
+            <p class="title">Wakanda Forever</p>
+          </div>
+        </div>
+ 
+        <div class="card-small" data-title="Jumanji" data-type="tv">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/avif/736x/d7/64/61/d764616d3a51de0be543cea2c0da55c6.avf" alt="Jumanji"/>
+            <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          </div>
+          <div class="card-meta">
+            <div class="meta-row">
+              <span>2016</span><span class="dot">•</span>
+              <i class="fa-solid fa-tv"></i><span>TV Series</span><span class="dot">•</span>
+              <span>PG</span>
+            </div>
+            <p class="title">Jumanji</p>
+          </div>
+        </div>
+
+
+         <div class="card-small" data-title="Finding Nemo" data-type="tv">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/736x/25/9a/8a/259a8a07edf57d278c5a23c3651abddc.jpg" alt="Finding Nemo"/>
+            <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          </div>
+          <div class="card-meta">
+            <div class="meta-row">
+              <span>2016</span><span class="dot">•</span>
+              <i class="fa-solid fa-tv"></i><span>TV Series</span><span class="dot">•</span>
+              <span>PG</span>
+            </div>
+            <p class="title">Finding Nemo</p>
+          </div>
+        </div>
+
+         <div class="card-small" data-title="Dora and the Lost City of Gold" data-type="tv">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/736x/45/e7/80/45e780030e8bd2d39a71a67aa8c0b104.jpg" alt="Dora and the Lost City of Gold"/>
+            <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          </div>
+          <div class="card-meta">
+            <div class="meta-row">
+              <span>2016</span><span class="dot">•</span>
+              <i class="fa-solid fa-tv"></i><span>TV Series</span><span class="dot">•</span>
+              <span>PG</span>
+            </div>
+            <p class="title">Dora and the Lost City of Gold</p>
+          </div>
+        </div>
+
+         <div class="card-small" data-title="Aladin" data-type="tv">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/1200x/1c/8b/7a/1c8b7a519aa24754d36148525f016bc1.jpg" alt="Aladin"/>
+            <button class="bookmark-btn"><i class="fa-regular fa-bookmark"></i></button>
+          </div>
+          <div class="card-meta">
+            <div class="meta-row">
+              <span>2016</span><span class="dot">•</span>
+              <i class="fa-solid fa-tv"></i><span>TV Series</span><span class="dot">•</span>
+              <span>PG</span>
+            </div>
+            <p class="title">Aladin</p>
+          </div>
+        </div>
+ 
+      </div><!-- /recommended-grid -->
+    </section>
+ 
+ 
+    <!-- ══ SCREEN 2: SEARCH RESULTS ══ -->
+    <section class="screen" id="search">
+ 
+      <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="search-input"
+          placeholder="Search for movies or TV series" autocomplete="off"/>
+      </div>
+ 
+      <p class="results-heading">
+        Found <span id="results-count">0</span> results for '<span id="results-query"></span>'
+      </p>
+ 
+      <div class="results-grid" id="results-grid"></div>
+ 
+    </section>
+ 
+ 
+    <!-- ══ SCREEN 3: BOOKMARKS ══ -->
+    <section class="screen" id="bookmarks">
+ 
+      <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="bookmarks-search"
+          placeholder="Search for bookmarked shows" autocomplete="off"/>
+      </div>
+ 
+      <h2 class="section-title">Bookmarked Movies</h2>
+      <div class="bookmarks-grid" id="bookmarked-movies"></div>
+ 
+      <h2 class="section-title">Bookmarked TV Series</h2>
+      <div class="bookmarks-grid" id="bookmarked-tv"></div>
+ 
+    </section>
+ 
+  </main>
+<body>
+</html>
